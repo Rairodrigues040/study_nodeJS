@@ -1,0 +1,2 @@
+forma de criar o projeto mais rápido:
+npm init -y
